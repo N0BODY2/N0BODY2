@@ -2,4 +2,5 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=n0body2&label=Profile%20views&color=0e75b6&style=flat" alt="n0body2" /> </p>
 
-Visit [NolimitHost](https://nolimithost.cc/)
+Visit [NolimitHost](https://nolimit.host/)
+Visit [NolimitCloud](https://nolimitcloud.eu/)
